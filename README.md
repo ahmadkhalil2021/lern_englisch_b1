@@ -11,10 +11,10 @@
 
 ## Ressourcen
 
-- **YouTube:** BBC Learning English, English with Lucy, TED-Ed, Tom Scott, Kurzgesagt
-- **Podcasts:** 6 Minute English, The Documentary Podcast, Luke's English Podcast, Freakonomics, The Daily
-- **Nachrichten:** BBC News, CNN 10, Breaking News English, The Guardian
-- **Bucher:** Penguin Readers, Oxford Bookworms (Level 3-4)
+- **YouTube:** VOA Learning English, Rachel's English, TED-Ed, Tom Scott, Kurzgesagt
+- **Podcasts:** All Ears English, This American Life, Stuff You Should Know, Freakonomics, The Daily (NYT)
+- **Nachrichten:** NPR News, CNN 10, Voice of America, The New York Times
+- **Bucher:** Penguin Readers (American Edition), Macmillan Readers (Level 3-4), Kurzgeschichten von O. Henry / Ernest Hemingway (Graded Readers)
 
 ## So funktioniert's
 
