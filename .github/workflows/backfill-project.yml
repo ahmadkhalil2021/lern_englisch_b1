@@ -1,0 +1,20 @@
+name: Backfill Project
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: 'Issue number to add to project (e.g. 1)'
+        required: true
+        type: string
+
+jobs:
+  add-to-project:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add issue to project
+        uses: actions/add-to-project@5afcf98fcd03f1c2f92c3c83f58ae24323cc57fd # v2.0.0
+        with:
+          project-url: https://github.com/users/ahmadkhalil2021/projects/1
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-url: https://github.com/ahmadkhalil2021/lern_englisch_b1/issues/${{ inputs.issue_number }}
